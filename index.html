@@ -1153,7 +1153,7 @@
        * ===================================================================== */
       const DIFF_ORDER = ['easy', 'medium', 'hard', 'expert'];
       const DIFF_CONFIG = {
-        easy:   { label: '簡單', minClues: 38, maxClues: 42, maxAttempts: 6,  budgetMs: 140 },
+        easy:   { label: '簡單', minClues: 47, maxClues: 51, maxAttempts: 6,  budgetMs: 140 },
         medium: { label: '中等', minClues: 32, maxClues: 35, maxAttempts: 6,  budgetMs: 160 },
         hard:   { label: '困難', minClues: 27, maxClues: 30, maxAttempts: 8,  budgetMs: 220 },
         expert: { label: '專家', minClues: 23, maxClues: 26, maxAttempts: 12, budgetMs: 360 }
@@ -1541,7 +1541,7 @@
         for (let k = 0; k < pairStarts.length && clues > targetClues; k++) {
           const a = pairStarts[k];
           const b = 80 - a;
-          if (clues - 2 < minClues) break;
+          if (clues - 2 < targetClues) break;
           const va = puzzle[a];
           const vb = puzzle[b];
           puzzle[a] = 0;
